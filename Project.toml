@@ -1,7 +1,7 @@
 name = "WeakCacheSets"
 uuid = "d30d5f5c-d141-4870-aa07-aabb0f5fe7d5"
 authors = ["oscarddssmith <oscar.smith@juliacomputing.com>"]
-version = "0.1.0"
+version = "0.1.1"
 
 [compat]
 julia = "1.10"
